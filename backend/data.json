@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "type": "reward",
+        "description": "Attentive in class and wrote class notes fully",
+        "stars": 5,
+        "amount": 10,
+        "timestamp": "2026-02-24T11:07:55.586099"
+    },
+    {
+        "id": "2",
+        "type": "reward",
+        "description": "Involved in outdoor play",
+        "stars": 3,
+        "amount": 5,
+        "timestamp": "2026-02-24T11:07:58.676493"
+    },
+    {
+        "id": "3",
+        "type": "deduction",
+        "description": "test2",
+        "stars": null,
+        "amount": 10,
+        "timestamp": "2026-02-24T11:08:08.391375"
+    }
+]

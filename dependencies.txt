@@ -1,0 +1,14 @@
+This file lists all the dependencies required for the Digital Rewarding System.
+
+### Backend (Python)
+These dependencies are installed via pip in the backend virtual environment:
+- fastapi (Web framework)
+- uvicorn (ASGI web server)
+- pydantic (Data validation)
+
+### Frontend (React / Node.js)
+These dependencies are installed via npm in the frontend directory:
+- react (UI library)
+- react-dom (DOM rendering)
+- lucide-react (Icon library)
+- vite (Build tool and development server)

@@ -1,0 +1,8 @@
+Attentive in class and wrote class notes fully|5|10
+Was disciped in class|4|5
+Completed homework on time|5|10
+Involved in outdoor play|3|5
+Was beautifully calm|4|5
+Helped with chores|4|10
+Read a book|5|15
+test|3|45
